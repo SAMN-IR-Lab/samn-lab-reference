@@ -1,0 +1,145 @@
+{
+  "ip-subnet-calculator": {
+    "id": "M0",
+    "en": "IP Subnet Calculator",
+    "fa": "محاسبه‌گر IP و زیرشبکه",
+    "url": "https://samn.ir/lab/ip-subnet-calculator/",
+    "files": [
+      "ip_subnet_calculator.py",
+      "test_ip_subnet_calculator.py",
+      "README.md"
+    ]
+  },
+  "vlsm-vlan-planner": {
+    "id": "M3",
+    "en": "VLSM/VLAN Planner",
+    "fa": "برنامه‌ریز VLSM و VLAN",
+    "url": "https://samn.ir/lab/vlsm-vlan-planner/",
+    "files": [
+      "vlsm_vlan_planner.py",
+      "test_vlsm_vlan_planner.py",
+      "README.md"
+    ]
+  },
+  "poe-port-calculator": {
+    "id": "M1",
+    "en": "PoE and Port Budget",
+    "fa": "محاسبه‌گر PoE و ظرفیت پورت",
+    "url": "https://samn.ir/lab/poe-port-calculator/",
+    "files": [
+      "poe_port_calculator.py",
+      "test_poe_port_calculator.py",
+      "README.md"
+    ]
+  },
+  "raid-capacity-calculator": {
+    "id": "M2",
+    "en": "RAID Capacity",
+    "fa": "محاسبه‌گر ظرفیت RAID",
+    "url": "https://samn.ir/lab/raid-capacity-calculator/",
+    "files": [
+      "raid_capacity_calculator.py",
+      "test_raid_capacity_calculator.py",
+      "README.md"
+    ]
+  },
+  "transfer-time-calculator": {
+    "id": "M4",
+    "en": "Transfer Time",
+    "fa": "محاسبه‌گر زمان انتقال اطلاعات",
+    "url": "https://samn.ir/lab/transfer-time-calculator/",
+    "files": [
+      "transfer_time_calculator.py",
+      "test_transfer_time_calculator.py",
+      "README.md"
+    ]
+  },
+  "cctv-storage-bandwidth-calculator": {
+    "id": "M5",
+    "en": "CCTV Storage and Bandwidth",
+    "fa": "محاسبه‌گر ظرفیت ذخیره‌سازی CCTV",
+    "url": "https://samn.ir/lab/cctv-storage-bandwidth-calculator/",
+    "files": [
+      "cctv_storage_bandwidth_calculator.py",
+      "test_cctv_storage_bandwidth_calculator.py",
+      "README.md"
+    ]
+  },
+  "backup-repository-calculator": {
+    "id": "M6",
+    "en": "Backup Repository",
+    "fa": "محاسبه‌گر مخزن پشتیبان‌گیری",
+    "url": "https://samn.ir/lab/backup-repository-calculator/",
+    "files": [
+      "backup_repository_calculator.py",
+      "test_backup_repository_calculator.py",
+      "README.md"
+    ]
+  },
+  "ups-power-calculator": {
+    "id": "M7",
+    "en": "UPS Power",
+    "fa": "محاسبه‌گر توان UPS",
+    "url": "https://samn.ir/lab/ups-power-cooling-calculator/",
+    "files": [
+      "ups_power_calculator.py",
+      "test_ups_power_calculator.py",
+      "README.md"
+    ]
+  },
+  "cluster-n-plus-one-calculator": {
+    "id": "M8",
+    "en": "Cluster N+1",
+    "fa": "محاسبه‌گر ظرفیت کلاستر N+1",
+    "url": "https://samn.ir/lab/cluster-n-plus-one-calculator/",
+    "files": [
+      "cluster_n_plus_one_calculator.py",
+      "test_cluster_n_plus_one_calculator.py",
+      "README.md"
+    ]
+  },
+  "fiber-optical-link-budget-calculator": {
+    "id": "M9",
+    "en": "Fiber Optical Link Budget",
+    "fa": "محاسبه‌گر افت لینک فیبر نوری",
+    "url": "https://samn.ir/lab/fiber-optical-link-budget-calculator/",
+    "files": [
+      "fiber_optical_link_budget_calculator.py",
+      "test_fiber_optical_link_budget_calculator.py",
+      "README.md"
+    ]
+  },
+  "fiber-transceiver-compatibility": {
+    "id": "M10",
+    "en": "Fiber Transceiver Profile Check",
+    "fa": "بررسی سازگاری ماژول فیبر نوری",
+    "url": "https://samn.ir/lab/fiber-transceiver-compatibility/",
+    "files": [
+      "fiber_transceiver_compatibility.py",
+      "test_fiber_transceiver_compatibility.py",
+      "README.md"
+    ]
+  },
+  "rack-designer": {
+    "id": "M11 (provisional)",
+    "en": "Rack U-space Check",
+    "fa": "شبیه‌ساز رک — کنترل فضای U",
+    "url": "https://samn.ir/lab/rack-designer/",
+    "files": [
+      "rack_designer.py",
+      "test_rack_designer.py",
+      "README.md"
+    ]
+  },
+  "hpe-ram-cpu-simulator": {
+    "id": "M12 (provisional)",
+    "en": "Server DIMM Capacity Check",
+    "fa": "شبیه‌ساز RAM و CPU سرور — کنترل ظرفیت",
+    "url": "https://samn.ir/lab/hpe-ram-cpu-simulator/",
+    "files": [
+      "hpe_ram_cpu_simulator.py",
+      "test_hpe_ram_cpu_simulator.py",
+      "README.md"
+    ]
+  }
+}
