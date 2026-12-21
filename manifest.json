@@ -141,5 +141,16 @@
       "test_hpe_ram_cpu_simulator.py",
       "README.md"
     ]
+  },
+  "hpe-storage": {
+    "id": "M13 (provisional)",
+    "en": "Storage-path and Hardware RAID Screening",
+    "fa": "انتخاب مسیر ذخیره‌سازی و RAID سرورهای HPE",
+    "url": "https://samn.ir/lab/hpe-storage/",
+    "files": [
+      "hpe_storage.py",
+      "test_hpe_storage.py",
+      "README.md"
+    ]
   }
 }

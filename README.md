@@ -21,6 +21,7 @@ Reference version 0.1.0 · Python 3.10+ · Standard library only.
 | M10 — Fiber Transceiver Profile Check / بررسی سازگاری ماژول فیبر نوری | [README](modules/fiber-transceiver-compatibility/README.md) | [SAMN](https://samn.ir/lab/fiber-transceiver-compatibility/) |
 | M11 (provisional) — Rack U-space Check / شبیه‌ساز رک — کنترل فضای U | [README](modules/rack-designer/README.md) | [SAMN](https://samn.ir/lab/rack-designer/) |
 | M12 (provisional) — Server DIMM Capacity Check / شبیه‌ساز RAM و CPU سرور — کنترل ظرفیت | [README](modules/hpe-ram-cpu-simulator/README.md) | [SAMN](https://samn.ir/lab/hpe-ram-cpu-simulator/) |
+| M13 (provisional) — Storage-path and Hardware RAID Screening / انتخاب مسیر ذخیره‌سازی و RAID سرورهای HPE | [README](modules/hpe-storage/README.md) | [SAMN](https://samn.ir/lab/hpe-storage/) |
 
 
 ## Run the tests / اجرای تست‌ها
