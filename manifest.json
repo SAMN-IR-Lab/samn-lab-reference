@@ -152,5 +152,27 @@
       "test_hpe_storage.py",
       "README.md"
     ]
+  },
+  "hpe-authenticity": {
+    "id": "M14 (provisional)",
+    "en": "HPE Authenticity Evidence Screening",
+    "fa": "غربالگری شواهد اصالت تجهیزات HPE",
+    "url": "https://samn.ir/lab/hpe-authenticity/",
+    "files": [
+      "hpe_authenticity.py",
+      "test_hpe_authenticity.py",
+      "README.md"
+    ]
+  },
+  "cisco-authenticity": {
+    "id": "M15 (provisional)",
+    "en": "Cisco Authenticity Identifier Comparison",
+    "fa": "تطبیق شناسه‌های اصالت تجهیزات Cisco",
+    "url": "https://samn.ir/lab/cisco-authenticity/",
+    "files": [
+      "cisco_authenticity.py",
+      "test_cisco_authenticity.py",
+      "README.md"
+    ]
   }
 }
