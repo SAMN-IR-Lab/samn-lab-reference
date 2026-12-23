@@ -24,6 +24,7 @@ Reference version 0.1.0 · Python 3.10+ · Standard library only.
 | M13 (provisional) — Storage-path and Hardware RAID Screening / انتخاب مسیر ذخیره‌سازی و RAID سرورهای HPE | [README](modules/hpe-storage/README.md) | [SAMN](https://samn.ir/lab/hpe-storage/) |
 | M14 (provisional) — HPE Authenticity Evidence Screening / غربالگری شواهد اصالت تجهیزات HPE | [README](modules/hpe-authenticity/README.md) | [SAMN](https://samn.ir/lab/hpe-authenticity/) |
 | M15 (provisional) — Cisco Authenticity Identifier Comparison / تطبیق شناسه‌های اصالت تجهیزات Cisco | [README](modules/cisco-authenticity/README.md) | [SAMN](https://samn.ir/lab/cisco-authenticity/) |
+| M16 (provisional) — LTO Tape Cartridge and Backup Window Estimate / محاسبه تعداد نوار LTO و زمان بکاپ | [README](modules/lto-tape-drive-calculator/README.md) | [SAMN](https://samn.ir/lab/lto-tape-drive-calculator/) |
 
 ## Run the tests / اجرای تست‌ها
 

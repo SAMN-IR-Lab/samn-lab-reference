@@ -174,5 +174,16 @@
       "test_cisco_authenticity.py",
       "README.md"
     ]
+  },
+  "lto-tape-drive-calculator": {
+    "id": "M16 (provisional)",
+    "en": "LTO Tape Cartridge and Backup Window Estimate",
+    "fa": "محاسبه تعداد نوار LTO و زمان بکاپ",
+    "url": "https://samn.ir/lab/lto-tape-drive-calculator/",
+    "files": [
+      "lto_tape_drive_calculator.py",
+      "test_lto_tape_drive_calculator.py",
+      "README.md"
+    ]
   }
 }
