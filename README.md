@@ -26,6 +26,9 @@ Reference version 0.1.0 · Python 3.10+ · Standard library only.
 | M15 (provisional) — Cisco Authenticity Identifier Comparison / تطبیق شناسه‌های اصالت تجهیزات Cisco | [README](modules/cisco-authenticity/README.md) | [SAMN](https://samn.ir/lab/cisco-authenticity/) |
 | M16 (provisional) — LTO Tape Cartridge and Backup Window Estimate / محاسبه تعداد نوار LTO و زمان بکاپ | [README](modules/lto-tape-drive-calculator/README.md) | [SAMN](https://samn.ir/lab/lto-tape-drive-calculator/) |
 
+| M17 (provisional) — Cisco Compatibility Evidence and PoE Screening / غربالگری سازگاری تجهیزات Cisco | [README](modules/cisco-compatibility-checker/README.md) | [SAMN](https://samn.ir/lab/cisco-compatibility-checker/) |
+| M18 (provisional) — Wi-Fi Indoor Link Estimate / تخمین پوشش Wi-Fi | [README](modules/wifi-planner/README.md) | [SAMN](https://samn.ir/lab/wifi-planner/) |
+
 ## Run the tests / اجرای تست‌ها
 
 Each directory is standalone. From the project root:
@@ -39,3 +42,4 @@ The examples deliberately implement bounded subsets of the live tools; productio
 ## Reporting / گزارش خطا
 
 Provide a synthetic, minimal input and expected versus actual output. Never include a real customer's IP assignments, credentials, topology or equipment serials. / فقط ورودی نمونه ساختگی و خروجی مورد انتظار و واقعی؛ از درج داده مشتری یا اطلاعات محرمانه پرهیز کنید.
+

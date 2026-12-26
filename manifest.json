@@ -185,5 +185,28 @@
       "test_lto_tape_drive_calculator.py",
       "README.md"
     ]
+  },
+  "cisco-compatibility-checker": {
+    "id": "M17 (provisional)",
+    "en": "Cisco Compatibility Evidence and PoE Screening",
+    "fa": "غربالگری سازگاری تجهیزات Cisco",
+    "url": "https://samn.ir/lab/cisco-compatibility-checker/",
+    "files": [
+      "cisco_compatibility_checker.py",
+      "test_cisco_compatibility_checker.py",
+      "README.md"
+    ]
+  },
+  "wifi-planner": {
+    "id": "M18 (provisional)",
+    "en": "Wi-Fi Indoor Link Estimate",
+    "fa": "تخمین پوشش Wi-Fi",
+    "url": "https://samn.ir/lab/wifi-planner/",
+    "files": [
+      "wifi_planner.py",
+      "test_wifi_planner.py",
+      "README.md"
+    ]
   }
 }
+
