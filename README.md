@@ -25,7 +25,6 @@ Reference version 0.1.0 · Python 3.10+ · Standard library only.
 | M14 (provisional) — HPE Authenticity Evidence Screening / غربالگری شواهد اصالت تجهیزات HPE | [README](modules/hpe-authenticity/README.md) | [SAMN](https://samn.ir/lab/hpe-authenticity/) |
 | M15 (provisional) — Cisco Authenticity Identifier Comparison / تطبیق شناسه‌های اصالت تجهیزات Cisco | [README](modules/cisco-authenticity/README.md) | [SAMN](https://samn.ir/lab/cisco-authenticity/) |
 | M16 (provisional) — LTO Tape Cartridge and Backup Window Estimate / محاسبه تعداد نوار LTO و زمان بکاپ | [README](modules/lto-tape-drive-calculator/README.md) | [SAMN](https://samn.ir/lab/lto-tape-drive-calculator/) |
-
 | M17 (provisional) — Cisco Compatibility Evidence and PoE Screening / غربالگری سازگاری تجهیزات Cisco | [README](modules/cisco-compatibility-checker/README.md) | [SAMN](https://samn.ir/lab/cisco-compatibility-checker/) |
 | M18 (provisional) — Wi-Fi Indoor Link Estimate / تخمین پوشش Wi-Fi | [README](modules/wifi-planner/README.md) | [SAMN](https://samn.ir/lab/wifi-planner/) |
 
